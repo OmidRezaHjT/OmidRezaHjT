@@ -15,7 +15,7 @@ name: OmidReza Hojjati
 role: Computer Engineering Student 
 location: Karaj, Iran
 focus: Networking → Cloud → DevOps
-learning_now: Docker & containerization
+learning_now: CICD
 languages:
   - Python (Django basics)
   - Bash / Linux administration
